@@ -1,0 +1,77 @@
+# Build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+
+# IDE - NetBeans
+nbproject/
+build/
+nbbuild/
+dist/
+nbdist/
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Test coverage
+*.exec
+jacoco.xml
+
+# Temporary files
+*.tmp
+*.bak
+*.orig
+
+# H2 Database files
+*.db
+*.trace.db
+*.lock.db
+
+# Documentation (interview prep - not for production)
+ASSIGNMENT_VALIDATION.md
+DEVELOPER_GUIDE.md
+Java_Microservices_Assignment_Koerber.pdf
+SETUP_GUIDE.md
+
+# Other
+*.class
+*.ctxt
+.mtj.tmp/
+hs_err_pid*
+replay_pid*
